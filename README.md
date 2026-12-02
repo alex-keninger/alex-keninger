@@ -17,16 +17,17 @@
 
 ### About Me
 
-I'm an AWS Solutions Architect with over 4 years of experience in the cloud industry. I currently support engaged cross-industry SMBs across the full range of AWS services, with specialized background in storage services, AI, and support engineering. 
+I'm an AWS Solutions Architect with 5+ years of experience in the cloud industry. I support mid-market enterprises translating complex business challenges into practical solutions across the full range of AWS services, with specialized background across storage services, AI/ML, and support engineering. 
+
+Seattle-based 🏙️, Iowa born-and-raised 🌽
 
 ---
 
-### What I'm Building With
+### What I'm Currently Building With
 
-- 🧠 AI Tools/Projects - Amazon Bedrock, Quick, Kiro, Claude Code
+- 🧠 AI Tools/Projects - Amazon Bedrock, Quick, Kiro, Claude, ChatGPT
 - 🪣 Storage - S3 Vectors, S3 Files, S3 Tables, Databricks
-- ☸️ Kubernetes/Docker — Deeper learning 
-- 🛠️ Terraform/CICD - Deeper learning
+- 🛠️ Security - AWS Continuum, AWS Security Hub
 
 ---
 
